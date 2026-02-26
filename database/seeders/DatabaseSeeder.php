@@ -1,0 +1,20 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+
+class DatabaseSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $this->call([
+            UserSeeder::class,
+            BrandSeeder::class,
+            MotorcycleSeeder::class,
+            MotorcycleImageSeeder::class,
+            NewsSeeder::class,
+            ContactMessageSeeder::class,
+        ]);
+    }
+}
